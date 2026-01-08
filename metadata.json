@@ -1,0 +1,5 @@
+{
+  "name": "SmartTask AI Manager",
+  "description": "A high-performance task management application featuring AI-powered task refinement and a focused 'Pending Only' view for maximum productivity.",
+  "requestFramePermissions": []
+}
